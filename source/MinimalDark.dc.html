@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Anshu Kushwaha — profile, minimal, dark</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0A0A0A}
+a{color:#FFFFFF}a:hover{color:#D4D4D8}
+@keyframes pulse{from{box-shadow:0 0 0 0 rgba(34,197,94,0.6)}to{box-shadow:0 0 0 8px rgba(34,197,94,0)}}
+.live{animation:pulse 1.8s ease-out infinite}
+@media (prefers-reduced-motion: reduce){.live{animation:none}}
+.btn{transition:background-color .18s ease,border-color .18s ease,box-shadow .18s ease,transform .18s ease}
+.btn svg{transition:transform .18s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary:hover{background:#E4E4E7 !important;box-shadow:0 6px 20px rgba(255,255,255,0.12) !important}
+.btn-ghost:hover{background:#1C1C1F !important;border-color:#52525B !important;box-shadow:0 6px 20px rgba(0,0,0,0.5) !important}
+.btn:hover .nudge{transform:translateX(3px)}
+.btn:hover .nudge-up{transform:translate(2px,-2px);stroke:#FFFFFF}
+.btn:focus-visible{outline:2px solid #FFFFFF;outline-offset:2px}
+@media (prefers-reduced-motion: reduce){.btn,.btn svg{transition:none}.btn:hover,.btn:hover .nudge,.btn:hover .nudge-up{transform:none}}
+</style>
+</helmet>
+<div id="top" style="width: 896px; box-sizing: border-box; background: #0A0A0A; color: #FFFFFF; font-family: Inter, system-ui, sans-serif; padding: 24px; display: flex; flex-direction: column; gap: 24px">
+
+<div style="background: #111111; border-radius: 24px; border: 1px solid #2A2A2E; box-shadow: 0 1px 2px rgba(0,0,0,0.4); padding: 72px 56px; display: flex; flex-direction: column; align-items: center; gap: 32px; text-align: center">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 16px">
+<h1 style="margin: 0; font: 600 88px/1.05 Inter, sans-serif; letter-spacing: 0.005em; color: #FFFFFF">Anshu <span style="color: #8A8A93">Kushwaha</span></h1>
+<div style="display: flex; align-items: center; justify-content: center; gap: 12px; font: 500 16px/1.3 Inter, sans-serif; color: #A1A1AA"><span style="color: #FFFFFF">Full Stack Developer</span><span aria-hidden="true" style="width: 4px; height: 4px; border-radius: 50%; background: #52525B"></span><span style="display: inline-flex; align-items: center; gap: 6px"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>Navi Mumbai, India</span></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 700px">
+<p style="margin: 0; font: 400 18px/1.65 Inter, sans-serif; color: #A1A1AA">Backend-focused. I design REST APIs with <span style="color: #FFFFFF; font-weight: 500">FastAPI</span> and data models in <span style="color: #FFFFFF; font-weight: 500">PostgreSQL</span> and <span style="color: #FFFFFF; font-weight: 500">MySQL</span>, using OpenAPI specs, typed clients, caching, background jobs and webhooks.</p>
+<p style="margin: 0; font: 400 18px/1.65 Inter, sans-serif; color: #A1A1AA">I work with authentication and access control through <span style="color: #FFFFFF; font-weight: 500">JWT, OAuth SSO, TOTP 2FA and role-based permissions</span>, and ship with <span style="color: #FFFFFF; font-weight: 500">Docker</span> and <span style="color: #FFFFFF; font-weight: 500">GitHub Actions</span>, backed by automated backups and rollbacks.</p>
+</div>
+<div style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: center">
+<a class="btn btn-primary" href="mailto:anshu04232@gmail.com" style="display: inline-flex; align-items: center; gap: 10px; height: 46px; padding: 0 18px; border-radius: 10px; text-decoration: none; font: 600 15px/1 Inter, sans-serif; background: #FFFFFF; color: #111111"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>Email me<svg class="nudge" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="btn btn-ghost" href="https://anshukus.vercel.app" style="display: inline-flex; align-items: center; gap: 10px; height: 46px; padding: 0 18px; border-radius: 10px; text-decoration: none; font: 600 15px/1 Inter, sans-serif; background: #111111; border: 1px solid #2A2A2E; box-shadow: 0 1px 2px rgba(0,0,0,0.4); color: #FFFFFF"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"></path></svg>Portfolio<svg class="nudge-up" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#A1A1AA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></a>
+<a class="btn btn-ghost" href="https://www.linkedin.com/in/anshhkw" style="display: inline-flex; align-items: center; gap: 10px; height: 46px; padding: 0 18px; border-radius: 10px; text-decoration: none; font: 600 15px/1 Inter, sans-serif; background: #111111; border: 1px solid #2A2A2E; box-shadow: 0 1px 2px rgba(0,0,0,0.4); color: #FFFFFF"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 014 0v4M12 10v7"></path></svg>LinkedIn<svg class="nudge-up" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#A1A1AA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></a>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 16px; padding: 8px 24px">
+<span style="text-align: center; font: 500 13px/1 Inter, sans-serif; color: #A1A1AA">Works with the tools you already ship on</span>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 32px; font: 600 20px/1 Inter, sans-serif; color: #A1A1AA">
+<span>Next.js</span><span>FastAPI</span><span>PostgreSQL</span><span>Docker</span><span>Cloudflare</span><span>AWS</span><span>Vercel</span>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 20px; padding-top: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px; align-items: center; text-align: center">
+<span style="display: inline-flex; align-items: center; height: 28px; padding: 0 12px; border-radius: 999px; background: #111111; border: 1px solid #2A2A2E; font: 500 12px/1 Inter, sans-serif; color: #D4D4D8">Featured projects</span>
+<h2 style="margin: 0; font: 600 44px/1.08 Inter, sans-serif; letter-spacing: 0.005em">Things I've built</h2>
+<p style="margin: 0; font: 400 16px/1.5 Inter, sans-serif; color: #A1A1AA; max-width: 560px">Recent projects, live and open source.</p>
+</div>
+<div style="background: #111111; border: 1px solid #2A2A2E; border-radius: 20px; box-shadow: 0 1px 2px rgba(0,0,0,0.4); overflow: hidden; display: flex; flex-direction: column">
+<div style="background: #0C0C0E; border-bottom: 1px solid #2A2A2E; padding: 28px 28px 0">
+<div style="border: 1px solid #2A2A2E; border-bottom: 0; border-radius: 12px 12px 0 0; background: #141416; padding: 18px 20px 0; display: grid; grid-template-columns: minmax(0, 1fr) 230px; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: baseline"><span style="font: 600 13px/1 Inter, sans-serif; color: #FFFFFF">Price history · 30 days</span><span style="font: 500 12px/1 Inter, sans-serif; color: #22C55E">Price dropped</span></div>
+<div style="display: flex; align-items: flex-end; gap: 6px; height: 110px"><div style="flex: 1; height: 62%; border-radius: 4px 4px 0 0; background: #2A2A2E"></div><div style="flex: 1; height: 66%; border-radius: 4px 4px 0 0; background: #2A2A2E"></div><div style="flex: 1; height: 64%; border-radius: 4px 4px 0 0; background: #2A2A2E"></div><div style="flex: 1; height: 70%; border-radius: 4px 4px 0 0; background: #2A2A2E"></div><div style="flex: 1; height: 68%; border-radius: 4px 4px 0 0; background: #2A2A2E"></div><div style="flex: 1; height: 72%; border-radius: 4px 4px 0 0; background: #2A2A2E"></div><div style="flex: 1; height: 69%; border-radius: 4px 4px 0 0; background: #2A2A2E"></div><div style="flex: 1; height: 74%; border-radius: 4px 4px 0 0; background: #2A2A2E"></div><div style="flex: 1; height: 71%; border-radius: 4px 4px 0 0; background: #2A2A2E"></div><div style="flex: 1; height: 58%; border-radius: 4px 4px 0 0; background: #22C55E"></div><div style="flex: 1; height: 54%; border-radius: 4px 4px 0 0; background: #22C55E"></div><div style="flex: 1; height: 50%; border-radius: 4px 4px 0 0; background: #22C55E"></div></div>
+</div>
+<div style="align-self: start; border: 1px solid #2A2A2E; border-radius: 10px; background: #18181B; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+<span style="display: inline-flex; align-items: center; gap: 6px; font: 600 12px/1 Inter, sans-serif; color: #FFFFFF"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0112 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.94 1.94 0 003.4 0"></path></svg>Email alert sent</span>
+<span style="font: 400 12px/1.5 Inter, sans-serif; color: #A1A1AA">A product you track is now cheaper.</span>
+</div>
+</div>
+</div>
+<div style="padding: 28px; display: flex; flex-direction: column; gap: 12px; flex: 1">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px"><h3 style="margin: 0; font: 600 26px/1.2 Inter, sans-serif; letter-spacing: 0.005em">Real-Time E-Commerce Price Monitor</h3><span style="font: 600 15px/1 Inter, sans-serif; color: #8A8A93">01</span></div>
+<p style="margin: 0; font: 400 15px/1.6 Inter, sans-serif; color: #A1A1AA">A full-stack scraping service that tracks product prices and availability in real time. Track products, see price-history trends and get email alerts when prices drop.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px"><span style="display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px; background: #18181B; border: 1px solid #2A2A2E; font: 500 12px/1 Inter, sans-serif; color: #D4D4D8">Next.js 14</span><span style="display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px; background: #18181B; border: 1px solid #2A2A2E; font: 500 12px/1 Inter, sans-serif; color: #D4D4D8">Supabase</span><span style="display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px; background: #18181B; border: 1px solid #2A2A2E; font: 500 12px/1 Inter, sans-serif; color: #D4D4D8">Cron jobs</span><span style="display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px; background: #18181B; border: 1px solid #2A2A2E; font: 500 12px/1 Inter, sans-serif; color: #D4D4D8">Firecrawl API</span><span style="display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px; background: #18181B; border: 1px solid #2A2A2E; font: 500 12px/1 Inter, sans-serif; color: #D4D4D8">Tailwind CSS</span><span style="display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px; background: #18181B; border: 1px solid #2A2A2E; font: 500 12px/1 Inter, sans-serif; color: #D4D4D8">Vercel</span></div>
+<div style="display: flex; gap: 8px; margin-top: auto; padding-top: 6px">
+<a class="btn btn-primary" href="https://shopalert.vercel.app/" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 10px; text-decoration: none; font: 600 14px/1 Inter, sans-serif; background: #FFFFFF; color: #111111">Live demo<svg class="nudge-up" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></a>
+<a class="btn btn-ghost" href="https://github.com/anshu042/real-time-price-monitor" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 10px; text-decoration: none; font: 600 14px/1 Inter, sans-serif; background: #111111; border: 1px solid #2A2A2E; color: #FFFFFF"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 00-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 015.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0012 .5z"></path></svg>Source code</a>
+</div>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+<div style="background: #111111; border: 1px solid #2A2A2E; border-radius: 20px; box-shadow: 0 1px 2px rgba(0,0,0,0.4); overflow: hidden; display: flex; flex-direction: column">
+<div style="background: #0C0C0E; border-bottom: 1px solid #2A2A2E; height: 200px; box-sizing: border-box; overflow: hidden; padding: 18px; display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 2px; border-right: 1px solid #222226; padding-right: 10px">
+<span style="font: 600 10px/1 Inter, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: #8A8A93; padding: 2px 8px 8px">Rooms</span>
+<div style="display: flex; align-items: center; gap: 7px; padding: 7px 8px; border-radius: 7px; background: transparent; font: 500 12px/1 Inter, sans-serif; color: #A1A1AA"><span style="font: 600 12px/1 Inter, sans-serif">#</span>general</div><div style="display: flex; align-items: center; gap: 7px; padding: 7px 8px; border-radius: 7px; background: #1F1F23; font: 500 12px/1 Inter, sans-serif; color: #FFFFFF"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 018 0v4"></path></svg>team-sync</div><div style="display: flex; align-items: center; gap: 7px; padding: 7px 8px; border-radius: 7px; background: transparent; font: 500 12px/1 Inter, sans-serif; color: #A1A1AA"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 018 0v4"></path></svg>project-x<span style="margin-left: auto; min-width: 18px; height: 18px; padding: 0 5px; box-sizing: border-box; border-radius: 999px; background: #FFFFFF; color: #111111; font: 600 10px/18px Inter, sans-serif; text-align: center">3</span></div><div style="display: flex; align-items: center; gap: 7px; padding: 7px 8px; border-radius: 7px; background: transparent; font: 500 12px/1 Inter, sans-serif; color: #A1A1AA"><span style="font: 600 12px/1 Inter, sans-serif">#</span>random</div>
+</div>
+<div style="display: flex; flex-direction: column; justify-content: space-between; min-width: 0">
+<div style="display: flex; align-items: center; justify-content: space-between">
+<span style="display: inline-flex; align-items: center; gap: 6px; font: 600 12px/1 Inter, sans-serif; color: #FFFFFF"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 018 0v4"></path></svg>team-sync</span>
+<div style="display: flex"><span style="width: 28px; height: 28px; border-radius: 50%; background: #FFFFFF; color: #111111; border: 2px solid #141416; margin-left: 0px; display: inline-flex; align-items: center; justify-content: center; font: 600 10px/1 Inter, sans-serif">AK</span><span style="width: 28px; height: 28px; border-radius: 50%; background: #27272A; color: #E4E4E7; border: 2px solid #141416; margin-left: -8px; display: inline-flex; align-items: center; justify-content: center; font: 600 10px/1 Inter, sans-serif">RS</span><span style="width: 28px; height: 28px; border-radius: 50%; background: #3F3F46; color: #E4E4E7; border: 2px solid #141416; margin-left: -8px; display: inline-flex; align-items: center; justify-content: center; font: 600 10px/1 Inter, sans-serif">PM</span></div>
+</div>
+<div style="border: 1px solid #2A2A2E; border-radius: 10px; background: #141416; padding: 12px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; align-items: center; gap: 8px; font: 500 12px/1 Inter, sans-serif; color: #D4D4D8"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"></path><path d="M9 12l2 2 4-4"></path></svg>Signed in · private room</div>
+<div style="display: flex; align-items: center; gap: 8px; font: 400 12px/1 Inter, sans-serif; color: #8A8A93"><span style="display: inline-flex; gap: 3px"><span style="width: 5px; height: 5px; border-radius: 50%; background: #A1A1AA"></span><span style="width: 5px; height: 5px; border-radius: 50%; background: #71717A"></span><span style="width: 5px; height: 5px; border-radius: 50%; background: #52525B"></span></span>Someone is typing</div>
+</div>
+</div>
+</div>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 12px; flex: 1">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px"><h3 style="margin: 0; font: 600 21px/1.2 Inter, sans-serif; letter-spacing: 0.005em">Multi-User Chat Room</h3><span style="font: 600 15px/1 Inter, sans-serif; color: #8A8A93">02</span></div>
+<p style="margin: 0; font: 400 14px/1.6 Inter, sans-serif; color: #A1A1AA">Secure real-time messaging with user authentication, cloud-stored chat history and private rooms.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px"><span style="display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px; background: #18181B; border: 1px solid #2A2A2E; font: 500 12px/1 Inter, sans-serif; color: #D4D4D8">Python</span><span style="display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px; background: #18181B; border: 1px solid #2A2A2E; font: 500 12px/1 Inter, sans-serif; color: #D4D4D8">Flask</span><span style="display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px; background: #18181B; border: 1px solid #2A2A2E; font: 500 12px/1 Inter, sans-serif; color: #D4D4D8">Socket.IO</span><span style="display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px; background: #18181B; border: 1px solid #2A2A2E; font: 500 12px/1 Inter, sans-serif; color: #D4D4D8">Firebase</span></div>
+<div style="display: flex; gap: 8px; margin-top: auto; padding-top: 6px">
+<a class="btn btn-primary" href="https://chattingroomapp.vercel.app/" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 10px; text-decoration: none; font: 600 14px/1 Inter, sans-serif; background: #FFFFFF; color: #111111">Live demo<svg class="nudge-up" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></a>
+<a class="btn btn-ghost" href="https://github.com/anshu042/multi-user-chat-room" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 10px; text-decoration: none; font: 600 14px/1 Inter, sans-serif; background: #111111; border: 1px solid #2A2A2E; color: #FFFFFF"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 00-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 015.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0012 .5z"></path></svg>Source code</a>
+</div>
+</div>
+</div>
+<div style="background: #111111; border: 1px solid #2A2A2E; border-radius: 20px; box-shadow: 0 1px 2px rgba(0,0,0,0.4); overflow: hidden; display: flex; flex-direction: column">
+<div style="background: #0C0C0E; border-bottom: 1px solid #2A2A2E; height: 200px; box-sizing: border-box; overflow: hidden; position: relative; display: flex; justify-content: center; padding-top: 22px">
+<div style="width: 190px; height: 230px; border-radius: 8px 8px 0 0; background: #FAFAFA; box-shadow: 0 10px 30px rgba(0,0,0,0.6); padding: 16px 16px 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 8px; transform: rotate(-3deg)">
+<div style="display: flex; align-items: center; justify-content: space-between"><span style="font: 600 13px/1 Inter, sans-serif; color: #111111">Score report</span><span style="font: 600 8px/1 Inter, sans-serif; color: #FFFFFF; background: #111111; padding: 4px 6px; border-radius: 4px">PDF</span></div>
+<span style="display: block; width: 70%; height: 5px; border-radius: 3px; background: #E4E4E7"></span>
+<div style="display: flex; flex-direction: column; margin-top: 4px"><div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 6px 0; border-top: 1px solid #ECECEE"><span style="font: 500 9px/1 Inter, sans-serif; color: #52525B">SGPA</span><span style="display: block; width: 44px; height: 5px; border-radius: 3px; background: #D4D4D8"></span></div><div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 6px 0; border-top: 1px solid #ECECEE"><span style="font: 500 9px/1 Inter, sans-serif; color: #52525B">CGPA</span><span style="display: block; width: 44px; height: 5px; border-radius: 3px; background: #D4D4D8"></span></div><div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 6px 0; border-top: 1px solid #ECECEE"><span style="font: 500 9px/1 Inter, sans-serif; color: #52525B">Percentage</span><span style="display: block; width: 44px; height: 5px; border-radius: 3px; background: #D4D4D8"></span></div></div>
+<span style="align-self: flex-start; margin-top: 2px; font: 500 8px/1 Inter, sans-serif; color: #52525B; border: 1px solid #E4E4E7; border-radius: 4px; padding: 4px 6px">Mumbai University formula</span>
+</div>
+<div style="position: absolute; right: 22px; bottom: 22px; display: inline-flex; align-items: center; gap: 8px; height: 34px; padding: 0 12px; border-radius: 9px; background: #FFFFFF; color: #111111; font: 600 12px/1 Inter, sans-serif; box-shadow: 0 6px 18px rgba(0,0,0,0.5)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>Download</div>
+<div style="position: absolute; left: 22px; top: 24px; display: flex; flex-direction: column; gap: 6px">
+<span style="display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px; background: #1C1C1F; border: 1px solid #2A2A2E; font: 500 11px/1 Inter, sans-serif; color: #D4D4D8">CGPA</span>
+<span style="display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px; background: #1C1C1F; border: 1px solid #2A2A2E; font: 500 11px/1 Inter, sans-serif; color: #D4D4D8">SGPA</span>
+<span style="display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px; background: #FFFFFF; border: 1px solid #FFFFFF; font: 600 11px/1 Inter, sans-serif; color: #111111">%</span>
+</div>
+</div>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 12px; flex: 1">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px"><h3 style="margin: 0; font: 600 21px/1.2 Inter, sans-serif; letter-spacing: 0.005em">Scorify</h3><span style="font: 600 15px/1 Inter, sans-serif; color: #8A8A93">03</span></div>
+<p style="margin: 0; font: 400 14px/1.6 Inter, sans-serif; color: #A1A1AA">Converts between CGPA, SGPA and percentage using Mumbai University formulas, with instant PDF reports.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px"><span style="display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px; background: #18181B; border: 1px solid #2A2A2E; font: 500 12px/1 Inter, sans-serif; color: #D4D4D8">Python</span><span style="display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px; background: #18181B; border: 1px solid #2A2A2E; font: 500 12px/1 Inter, sans-serif; color: #D4D4D8">Flask</span><span style="display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px; background: #18181B; border: 1px solid #2A2A2E; font: 500 12px/1 Inter, sans-serif; color: #D4D4D8">ReportLab</span><span style="display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px; background: #18181B; border: 1px solid #2A2A2E; font: 500 12px/1 Inter, sans-serif; color: #D4D4D8">Vercel</span></div>
+<div style="display: flex; gap: 8px; margin-top: auto; padding-top: 6px">
+<a class="btn btn-primary" href="https://scorifyy.vercel.app/" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 10px; text-decoration: none; font: 600 14px/1 Inter, sans-serif; background: #FFFFFF; color: #111111">Live demo<svg class="nudge-up" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></a>
+<a class="btn btn-ghost" href="https://github.com/anshu042/academic-score-calculator" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 10px; text-decoration: none; font: 600 14px/1 Inter, sans-serif; background: #111111; border: 1px solid #2A2A2E; color: #FFFFFF"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 00-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 015.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0012 .5z"></path></svg>Source code</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 20px; padding-top: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px; align-items: center; text-align: center">
+<span style="display: inline-flex; align-items: center; height: 28px; padding: 0 12px; border-radius: 999px; background: #111111; border: 1px solid #2A2A2E; font: 500 12px/1 Inter, sans-serif; color: #D4D4D8">What I work on</span>
+<h2 style="margin: 0; font: 600 44px/1.08 Inter, sans-serif; letter-spacing: 0.005em">From the database to the deploy</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px">
+<sc-for list="{{focus}}" as="f" hint-placeholder-count="5">
+<div style="background: #111111; border: 1px solid #2A2A2E; border-radius: 16px; box-shadow: 0 1px 2px rgba(0,0,0,0.4); padding: 24px; display: flex; flex-direction: column; gap: 12px">
+<div style="width: 40px; height: 40px; border-radius: 10px; background: #1C1C1E; border: 1px solid #2A2A2E; display: flex; align-items: center; justify-content: center">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{f.icon}}"></path></svg>
+</div>
+<span style="font: 600 16px/1.3 Inter, sans-serif">{{f.title}}</span>
+<span style="font: 400 14px/1.55 Inter, sans-serif; color: #A1A1AA">{{f.body}}</span>
+</div>
+</sc-for>
+<div style="background: #FFFFFF; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 10px; color: #111111">
+<span style="font: 500 13px/1 Inter, sans-serif; color: #52525B">Lighthouse performance</span>
+<span style="font: 600 48px/1 Inter, sans-serif; letter-spacing: 0.005em">56 → 80+</span>
+<span style="font: 400 14px/1.55 Inter, sans-serif; color: #52525B">on a production site after Core Web Vitals tuning</span>
+</div>
+</div>
+</div>
+
+<div style="background: #111111; border: 1px solid #2A2A2E; border-radius: 24px; box-shadow: 0 1px 2px rgba(0,0,0,0.4); padding: 40px; display: flex; flex-direction: column; gap: 24px; margin-top: 24px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h2 style="margin: 0; font: 600 36px/1.1 Inter, sans-serif; letter-spacing: 0.005em">Stack</h2>
+<span style="font: 400 15px/1.5 Inter, sans-serif; color: #A1A1AA">The tools I use across every layer of a product.</span>
+</div>
+<span style="display: inline-flex; align-items: center; gap: 8px; font: 500 13px/1 Inter, sans-serif; color: #A1A1AA; white-space: nowrap"><span style="width: 14px; height: 14px; border-radius: 4px; background: #FFFFFF"></span>Core stack</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font: 600 11px/1 Inter, sans-serif; letter-spacing: 0.1em; text-transform: uppercase; color: #8A8A93">Languages</span>
+<div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px">
+<div style="border: 1px solid #3F3F46; border-radius: 12px; background: #18181B; padding: 14px 12px; display: flex; flex-direction: column; align-items: center; gap: 10px">
+<span style="width: 40px; height: 40px; border-radius: 10px; background: #FFFFFF; color: #111111; display: flex; align-items: center; justify-content: center; font: 600 15px/1 Inter, sans-serif">TS</span>
+<span style="font: 500 13px/1 Inter, sans-serif; color: #FFFFFF">TypeScript</span>
+</div><div style="border: 1px solid #2A2A2E; border-radius: 12px; background: #141416; padding: 14px 12px; display: flex; flex-direction: column; align-items: center; gap: 10px">
+<span style="width: 40px; height: 40px; border-radius: 10px; background: #222226; color: #E4E4E7; display: flex; align-items: center; justify-content: center; font: 600 15px/1 Inter, sans-serif">JS</span>
+<span style="font: 500 13px/1 Inter, sans-serif; color: #A1A1AA">JavaScript</span>
+</div><div style="border: 1px solid #3F3F46; border-radius: 12px; background: #18181B; padding: 14px 12px; display: flex; flex-direction: column; align-items: center; gap: 10px">
+<span style="width: 40px; height: 40px; border-radius: 10px; background: #FFFFFF; color: #111111; display: flex; align-items: center; justify-content: center; font: 600 15px/1 Inter, sans-serif">Py</span>
+<span style="font: 500 13px/1 Inter, sans-serif; color: #FFFFFF">Python</span>
+</div><div style="border: 1px solid #2A2A2E; border-radius: 12px; background: #141416; padding: 14px 12px; display: flex; flex-direction: column; align-items: center; gap: 10px">
+<span style="width: 40px; height: 40px; border-radius: 10px; background: #222226; color: #E4E4E7; display: flex; align-items: center; justify-content: center; font: 600 15px/1 Inter, sans-serif">PHP</span>
+<span style="font: 500 13px/1 Inter, sans-serif; color: #A1A1AA">PHP</span>
+</div><div style="border: 1px solid #2A2A2E; border-radius: 12px; background: #141416; padding: 14px 12px; display: flex; flex-direction: column; align-items: center; gap: 10px">
+<span style="width: 40px; height: 40px; border-radius: 10px; background: #222226; color: #E4E4E7; display: flex; align-items: center; justify-content: center; font: 600 15px/1 Inter, sans-serif">&lt;/&gt;</span>
+<span style="font: 500 13px/1 Inter, sans-serif; color: #A1A1AA">HTML</span>
+</div><div style="border: 1px solid #2A2A2E; border-radius: 12px; background: #141416; padding: 14px 12px; display: flex; flex-direction: column; align-items: center; gap: 10px">
+<span style="width: 40px; height: 40px; border-radius: 10px; background: #222226; color: #E4E4E7; display: flex; align-items: center; justify-content: center; font: 600 15px/1 Inter, sans-serif">{ }</span>
+<span style="font: 500 13px/1 Inter, sans-serif; color: #A1A1AA">CSS</span>
+</div>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font: 600 11px/1 Inter, sans-serif; letter-spacing: 0.1em; text-transform: uppercase; color: #8A8A93">Layers</span>
+<div style="position: relative; display: flex; flex-direction: column">
+<div aria-hidden="true" style="position: absolute; left: 24px; top: 44px; bottom: 44px; width: 1px; background: #2A2A2E"></div>
+<div style="display: grid; grid-template-columns: 48px 180px minmax(0, 1fr); gap: 20px; align-items: start; padding: 20px 0; border-bottom: 1px solid #222226; position: relative">
+<div style="position: relative; z-index: 1; width: 48px; height: 48px; border-radius: 12px; background: #18181B; border: 1px solid #2A2A2E; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"></rect><path d="M8 20h8M12 16v4"></path></svg></div>
+<div style="display: flex; flex-direction: column; gap: 6px; padding-top: 4px"><span style="font: 600 16px/1.2 Inter, sans-serif; color: #FFFFFF">Frontend</span><span style="font: 400 13px/1.4 Inter, sans-serif; color: #A1A1AA">Interfaces and public sites</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; padding-top: 8px"><span style="display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 8px; background: #FFFFFF; border: 1px solid #FFFFFF; font: 600 13px/1 Inter, sans-serif; color: #111111">Next.js</span><span style="display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 8px; background: #18181B; border: 1px solid #2A2A2E; font: 500 13px/1 Inter, sans-serif; color: #D4D4D8">React</span><span style="display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 8px; background: #18181B; border: 1px solid #2A2A2E; font: 500 13px/1 Inter, sans-serif; color: #D4D4D8">Astro</span><span style="display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 8px; background: #18181B; border: 1px solid #2A2A2E; font: 500 13px/1 Inter, sans-serif; color: #D4D4D8">Bootstrap</span></div>
+</div>
+<div style="display: grid; grid-template-columns: 48px 180px minmax(0, 1fr); gap: 20px; align-items: start; padding: 20px 0; border-bottom: 1px solid #222226; position: relative">
+<div style="position: relative; z-index: 1; width: 48px; height: 48px; border-radius: 12px; background: #18181B; border: 1px solid #2A2A2E; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="2"></rect><rect x="3" y="13" width="18" height="7" rx="2"></rect><path d="M7 7.5h.01M7 16.5h.01"></path></svg></div>
+<div style="display: flex; flex-direction: column; gap: 6px; padding-top: 4px"><span style="font: 600 16px/1.2 Inter, sans-serif; color: #FFFFFF">Backend</span><span style="font: 400 13px/1.4 Inter, sans-serif; color: #A1A1AA">APIs, auth and business logic</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; padding-top: 8px"><span style="display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 8px; background: #FFFFFF; border: 1px solid #FFFFFF; font: 600 13px/1 Inter, sans-serif; color: #111111">FastAPI</span><span style="display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 8px; background: #18181B; border: 1px solid #2A2A2E; font: 500 13px/1 Inter, sans-serif; color: #D4D4D8">Node.js</span><span style="display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 8px; background: #18181B; border: 1px solid #2A2A2E; font: 500 13px/1 Inter, sans-serif; color: #D4D4D8">Flask</span><span style="display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 8px; background: #18181B; border: 1px solid #2A2A2E; font: 500 13px/1 Inter, sans-serif; color: #D4D4D8">WordPress</span></div>
+</div>
+<div style="display: grid; grid-template-columns: 48px 180px minmax(0, 1fr); gap: 20px; align-items: start; padding: 20px 0; border-bottom: 1px solid #222226; position: relative">
+<div style="position: relative; z-index: 1; width: 48px; height: 48px; border-radius: 12px; background: #18181B; border: 1px solid #2A2A2E; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="8" ry="2.5"></ellipse><path d="M4 5.5v13c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5v-13M4 12c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5"></path></svg></div>
+<div style="display: flex; flex-direction: column; gap: 6px; padding-top: 4px"><span style="font: 600 16px/1.2 Inter, sans-serif; color: #FFFFFF">Databases</span><span style="font: 400 13px/1.4 Inter, sans-serif; color: #A1A1AA">Schema design and migrations</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; padding-top: 8px"><span style="display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 8px; background: #FFFFFF; border: 1px solid #FFFFFF; font: 600 13px/1 Inter, sans-serif; color: #111111">PostgreSQL</span><span style="display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 8px; background: #18181B; border: 1px solid #2A2A2E; font: 500 13px/1 Inter, sans-serif; color: #D4D4D8">MySQL</span><span style="display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 8px; background: #18181B; border: 1px solid #2A2A2E; font: 500 13px/1 Inter, sans-serif; color: #D4D4D8">SQLite</span><span style="display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 8px; background: #18181B; border: 1px solid #2A2A2E; font: 500 13px/1 Inter, sans-serif; color: #D4D4D8">Firebase</span></div>
+</div>
+<div style="display: grid; grid-template-columns: 48px 180px minmax(0, 1fr); gap: 20px; align-items: start; padding: 20px 0;  position: relative">
+<div style="position: relative; z-index: 1; width: 48px; height: 48px; border-radius: 12px; background: #18181B; border: 1px solid #2A2A2E; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a4.5 4.5 0 01-.5-9A6 6 0 0118 8.5a4 4 0 01-.5 9.5z"></path></svg></div>
+<div style="display: flex; flex-direction: column; gap: 6px; padding-top: 4px"><span style="font: 600 16px/1.2 Inter, sans-serif; color: #FFFFFF">DevOps & Cloud</span><span style="font: 400 13px/1.4 Inter, sans-serif; color: #A1A1AA">Build, ship and host</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; padding-top: 8px"><span style="display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 8px; background: #FFFFFF; border: 1px solid #FFFFFF; font: 600 13px/1 Inter, sans-serif; color: #111111">Docker</span><span style="display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 8px; background: #18181B; border: 1px solid #2A2A2E; font: 500 13px/1 Inter, sans-serif; color: #D4D4D8">GitHub Actions</span><span style="display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 8px; background: #18181B; border: 1px solid #2A2A2E; font: 500 13px/1 Inter, sans-serif; color: #D4D4D8">Cloudflare</span><span style="display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 8px; background: #18181B; border: 1px solid #2A2A2E; font: 500 13px/1 Inter, sans-serif; color: #D4D4D8">AWS</span><span style="display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 8px; background: #18181B; border: 1px solid #2A2A2E; font: 500 13px/1 Inter, sans-serif; color: #D4D4D8">Vercel</span><span style="display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 8px; background: #18181B; border: 1px solid #2A2A2E; font: 500 13px/1 Inter, sans-serif; color: #D4D4D8">Linux</span><span style="display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 8px; background: #18181B; border: 1px solid #2A2A2E; font: 500 13px/1 Inter, sans-serif; color: #D4D4D8">Git</span></div>
+</div>
+</div>
+</div>
+</div>
+
+<div style="background: #111111; border: 1px solid #2A2A2E; border-radius: 24px; box-shadow: 0 1px 2px rgba(0,0,0,0.4); padding: 40px; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px"><h2 style="margin: 0; font: 600 36px/1.1 Inter, sans-serif; letter-spacing: 0.005em">Experience</h2><span style="font: 500 13px/1 Inter, sans-serif; color: #A1A1AA">3 roles · 2026</span></div>
+<div style="display: flex; flex-direction: column">
+<div style="display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 18px; padding-bottom: 28px; position: relative">
+<div aria-hidden="true" style="position: absolute; left: 21px; top: 44px; bottom: 0; width: 2px; background: #222226"></div>
+<div style="position: relative; z-index: 1; width: 44px; height: 44px; border-radius: 12px; background: #FFFFFF; border: 1px solid #FFFFFF; color: #111111; display: flex; align-items: center; justify-content: center; font: 600 16px/1 Inter, sans-serif">01</div>
+<div style="display: flex; flex-direction: column; gap: 12px; padding-top: 2px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font: 600 17px/1.3 Inter, sans-serif; color: #FFFFFF">Full Stack Developer</span><span style="font: 400 14px/1.3 Inter, sans-serif; color: #A1A1AA"><span style="color: #E4E4E7">LeapSwitch Networks</span> · Full-time</span></div>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 12px; border-radius: 999px; background: #052E16; border: 1px solid #166534; font: 500 12px/1 Inter, sans-serif; color: #86EFAC"><span style="width: 6px; height: 6px; border-radius: 50%; background: #22C55E"></span>Sep 2026 – Present</span>
+</div>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px"><li style="display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 8px; font: 400 15px/1.55 Inter, sans-serif; color: #D4D4D8"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-top: 4px"><path d="M5 12l5 5L20 7"></path></svg><span>Built admin dashboards with FastAPI, Next.js and PostgreSQL: RBAC, mandatory 2FA, content and pricing management, one-click website rebuilds.</span></li><li style="display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 8px; font: 400 15px/1.55 Inter, sans-serif; color: #D4D4D8"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-top: 4px"><path d="M5 12l5 5L20 7"></path></svg><span>Moved Astro website content and pricing from WordPress and hardcoded files to build-time API sync.</span></li><li style="display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 8px; font: 400 15px/1.55 Inter, sans-serif; color: #D4D4D8"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-top: 4px"><path d="M5 12l5 5L20 7"></path></svg><span>Raised a production site’s Lighthouse performance score from 56 to above 80.</span></li><li style="display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 8px; font: 400 15px/1.55 Inter, sans-serif; color: #D4D4D8"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-top: 4px"><path d="M5 12l5 5L20 7"></path></svg><span>Migrated an application from SQLite to MySQL across 36 files and set up its CI/CD in GitHub Actions.</span></li><li style="display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 8px; font: 400 15px/1.55 Inter, sans-serif; color: #D4D4D8"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-top: 4px"><path d="M5 12l5 5L20 7"></path></svg><span>Built custom WordPress plugins and integrated the HostBill and SmarterMail APIs.</span></li></ul>
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 18px; padding-bottom: 28px; position: relative">
+<div aria-hidden="true" style="position: absolute; left: 21px; top: 44px; bottom: 0; width: 2px; background: #222226"></div>
+<div style="position: relative; z-index: 1; width: 44px; height: 44px; border-radius: 12px; background: #18181B; border: 1px solid #2A2A2E; color: #E4E4E7; display: flex; align-items: center; justify-content: center; font: 600 16px/1 Inter, sans-serif">02</div>
+<div style="display: flex; flex-direction: column; gap: 12px; padding-top: 2px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font: 600 17px/1.3 Inter, sans-serif; color: #FFFFFF">Full Stack Developer Intern</span><span style="font: 400 14px/1.3 Inter, sans-serif; color: #A1A1AA"><span style="color: #E4E4E7">LeapSwitch Networks</span> · Internship</span></div>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; height: 28px; padding: 0 12px; border-radius: 999px; background: #1C1C1E; border: 1px solid #2A2A2E; font: 500 12px/1 Inter, sans-serif; color: #D4D4D8">Mar – Aug 2026</span>
+</div>
+<p style="margin: 0; font: 400 15px/1.55 Inter, sans-serif; color: #A1A1AA">Joined LeapSwitch as an intern and moved to a full-time role in September 2026.</p>
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 18px; padding-bottom: 0px; position: relative">
+
+<div style="position: relative; z-index: 1; width: 44px; height: 44px; border-radius: 12px; background: #18181B; border: 1px solid #2A2A2E; color: #E4E4E7; display: flex; align-items: center; justify-content: center; font: 600 16px/1 Inter, sans-serif">03</div>
+<div style="display: flex; flex-direction: column; gap: 12px; padding-top: 2px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font: 600 17px/1.3 Inter, sans-serif; color: #FFFFFF">Full Stack Developer Intern</span><span style="font: 400 14px/1.3 Inter, sans-serif; color: #A1A1AA"><span style="color: #E4E4E7">Codec Technologies</span> · Internship</span></div>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; height: 28px; padding: 0 12px; border-radius: 999px; background: #1C1C1E; border: 1px solid #2A2A2E; font: 500 12px/1 Inter, sans-serif; color: #D4D4D8">Jan – Apr 2026</span>
+</div>
+<p style="margin: 0; font: 400 15px/1.55 Inter, sans-serif; color: #A1A1AA">Completed a 3-month AICTE-approved full-stack development internship.</p>
+</div>
+</div>
+
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+<div style="background: #111111; border: 1px solid #2A2A2E; border-radius: 16px; padding: 24px; display: flex; align-items: flex-start; gap: 16px">
+<div style="flex-shrink: 0; width: 48px; height: 48px; border-radius: 12px; background: #18181B; border: 1px solid #2A2A2E; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5L12 4l9 5.5"></path><path d="M4 9.5h16"></path><path d="M6 10v7M10 10v7M14 10v7M18 10v7"></path><path d="M3.5 20h17M4.5 17h15"></path></svg></div>
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
+<span style="font: 500 12px/1 Inter, sans-serif; color: #A1A1AA">2024 – 2026</span>
+<span style="font: 600 22px/1.2 Inter, sans-serif">Master of Computer Applications</span>
+<span style="font: 400 14px/1.4 Inter, sans-serif; color: #A1A1AA">University of Mumbai</span>
+</div></div>
+<div style="background: #111111; border: 1px solid #2A2A2E; border-radius: 16px; padding: 24px; display: flex; align-items: flex-start; gap: 16px">
+<div style="flex-shrink: 0; width: 48px; height: 48px; border-radius: 12px; background: #18181B; border: 1px solid #2A2A2E; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5L12 4l9 5.5"></path><path d="M4 9.5h16"></path><path d="M6 10v7M10 10v7M14 10v7M18 10v7"></path><path d="M3.5 20h17M4.5 17h15"></path></svg></div>
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
+<span style="font: 500 12px/1 Inter, sans-serif; color: #A1A1AA">2021 – 2024</span>
+<span style="font: 600 22px/1.2 Inter, sans-serif">B.Sc. Computer Science</span>
+<span style="font: 400 14px/1.4 Inter, sans-serif; color: #A1A1AA">University of Mumbai</span>
+</div></div>
+</div>
+
+<div style="background: #FFFFFF; border-radius: 24px; padding: 56px 40px; display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center; color: #111111">
+<h2 style="margin: 0; font: 600 52px/1.05 Inter, sans-serif; letter-spacing: 0.005em">Let's build something.</h2>
+<p style="margin: 0; font: 400 17px/1.5 Inter, sans-serif; color: #52525B">Open to full-stack and backend developer roles.</p>
+<div style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; padding-top: 8px">
+<a href="mailto:anshu04232@gmail.com" style="display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 18px; border-radius: 10px; background: #111111; color: #FFFFFF; text-decoration: none; font: 600 15px/1 Inter, sans-serif">anshu04232@gmail.com</a>
+<a href="#top" style="display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 18px; border-radius: 10px; border: 1px solid #A1A1AA; color: #111111; text-decoration: none; font: 600 15px/1 Inter, sans-serif">Back to top</a>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":896,"height":4345}}'>
+class Component extends DCLogic {
+renderVals() {
+const now = 11;
+return {
+months: 'JFMAMJJASOND'.split('').map((label, i) => ({ label, color: i === now ? '#FFFFFF' : '#A1A1AA' })),
+tracks: [
+{ row: 2, name: 'Codec Technologies', span: '2 / 6', bg: '#1C1C1E', fg: '#D4D4D8', note: 'Internship' },
+{ row: 3, name: 'LeapSwitch · Intern', span: '4 / 10', bg: '#2A2A2E', fg: '#FFFFFF', note: 'Dashboards, migrations' },
+{ row: 4, name: 'LeapSwitch · Full-time', span: '10 / 14', bg: '#FFFFFF', fg: '#111111', note: 'Now' }
+],
+focus: [
+{ title: 'Admin dashboards', body: 'Role-based access, 2FA, OAuth sign-in, audit logs and release versioning.', icon: 'M3 4h18v12H3zM8 20h8M12 16v4' },
+{ title: 'Content pipelines', body: 'Build-time API sync into static sites, with checks that protect live pages.', icon: 'M4 6h10M4 12h16M4 18h7M17 3l3 3-3 3' },
+{ title: 'Performance', body: 'Lighthouse and Core Web Vitals tuning, GA4 and GTM analytics.', icon: 'M13 2L4 14h7l-1 8 9-12h-7z' },
+{ title: 'Integrations', body: 'Billing, email provisioning and lead-capture APIs.', icon: 'M9 7H6a4 4 0 000 8h3M15 7h3a4 4 0 010 8h-3M8 11h8' },
+{ title: 'Delivery', body: 'Docker and GitHub Actions pipelines with tests, approval gates and rollback.', icon: 'M12 3v12M7 10l5 5 5-5M4 21h16' }
+],
+stack: [
+{ label: 'Frontend', items: ['Next.js', 'React', 'Astro', 'Bootstrap'] },
+{ label: 'Backend', items: ['FastAPI', 'Node.js', 'Flask', 'WordPress'] },
+{ label: 'Databases', items: ['PostgreSQL', 'MySQL', 'SQLite', 'Firebase'] },
+{ label: 'DevOps & Cloud', items: ['Docker', 'GitHub Actions', 'Cloudflare', 'AWS', 'Vercel', 'Linux', 'Git'] }
+],
+leap: [
+'Built admin dashboards with FastAPI, Next.js and PostgreSQL: RBAC, mandatory 2FA, content and pricing management, one-click website rebuilds.',
+'Moved Astro website content and pricing from WordPress and hardcoded files to build-time API sync.',
+'Raised a production site’s Lighthouse performance score from 56 to above 80.',
+'Migrated an application from SQLite to MySQL across 36 files and set up its CI/CD in GitHub Actions.',
+'Built custom WordPress plugins and integrated the HostBill and SmarterMail APIs.'
+]
+};
+}
+}
+</script>
+</body>
+</html>
