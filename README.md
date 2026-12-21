@@ -1,63 +1,67 @@
-<div align="center">
+<a id="top"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,100:38BDF8&height=100&section=header&text=&fontSize=0" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/header-dark.svg"><img src="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/header-light.svg" alt="Anshu Kushwaha. Full Stack Developer, Navi Mumbai, India. Available for work. TypeScript, Python, Next.js, FastAPI, PostgreSQL." width="100%"></picture>
 
-<h1 align="center">Hi 👋, I'm Anshu Kushwaha</h1>
-<h3 align="center">Software Developer | Python, MySQL, Firebase, REST APIs | Full-Stack & Real-Time Web Apps</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=20&duration=3000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full-Stack+%26+Real-Time+Application+Developer;Web+Development;Building+Scalable+and+Clean+Systems" />
+<p>
+<a href="mailto:anshu04232@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/btn-email-dark.svg"><img src="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/btn-email-light.svg" alt="Email me"></picture></a> <a href="https://anshukus.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/btn-portfolio-dark.svg"><img src="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/btn-portfolio-light.svg" alt="Portfolio"></picture></a> <a href="https://www.linkedin.com/in/anshhkw"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/btn-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/btn-linkedin-light.svg" alt="LinkedIn"></picture></a>
 </p>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/about-dark.svg"><img src="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/about-light.svg" alt="About: I build full-stack web applications end to end: database design, REST APIs, admin dashboards, fast public websites and the CI/CD that ships them. I work mostly with TypeScript and Python, and care about secure access control, measurable performance and maintainable code." width="100%"></picture>
 
-## 👨‍💻 About Me
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/languages-dark.svg"><img src="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/languages-light.svg" alt="Languages: TypeScript, JavaScript, Python, PHP, HTML, CSS" width="100%"></picture>
 
-I enjoy building scalable backend systems, real-time communication solutions, and data-driven applications.  
-I focus on writing clean, maintainable code while continuously learning and adapting to new technologies.
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/label-stack-dark.svg"><img src="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/label-stack-light.svg" alt="Stack" width="100%"></picture>
 
----
+<details open>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/stack-frontend-dark.svg"><img src="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/stack-frontend-light.svg" alt="Frontend: Next.js, React, Astro, Bootstrap" width="96%"></picture></summary>
 
-## ⚙️ Tech Stack
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/stack-frontend-body-dark.svg"><img src="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/stack-frontend-body-light.svg" alt="Next.js, React, Astro, Bootstrap" width="100%"></picture>
 
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
+</details>
 
----
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/stack-backend-dark.svg"><img src="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/stack-backend-light.svg" alt="Backend: FastAPI, Node.js, Flask, WordPress" width="96%"></picture></summary>
 
-## 💼 Experience
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/stack-backend-body-dark.svg"><img src="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/stack-backend-body-light.svg" alt="FastAPI, Node.js, Flask, WordPress" width="100%"></picture>
 
-Data Science & Business Analytics Intern  
-Worked with real-world data to analyze trends and generate actionable insights  
-Hands-on experience in backend development and real-time systems  
-Comfortable collaborating with teams and solving technical challenges  
+</details>
 
----
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/stack-databases-dark.svg"><img src="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/stack-databases-light.svg" alt="Databases: PostgreSQL, MySQL, SQLite, Firebase" width="96%"></picture></summary>
 
-## 📜 Certifications
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/stack-databases-body-dark.svg"><img src="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/stack-databases-body-light.svg" alt="PostgreSQL, MySQL, SQLite, Firebase" width="100%"></picture>
 
-Python Programming  
-Object-Oriented Programming  
-JavaScript  
-Web Development with Node.js  
+</details>
 
----
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/stack-devops-cloud-dark.svg"><img src="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/stack-devops-cloud-light.svg" alt="DevOps &amp; Cloud: Docker, GitHub Actions, Cloudflare, AWS, Vercel, Linux, Git" width="96%"></picture></summary>
 
-## 📊 GitHub Activity
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/stack-devops-cloud-body-dark.svg"><img src="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/stack-devops-cloud-body-light.svg" alt="Docker, GitHub Actions, Cloudflare, AWS, Vercel, Linux, Git" width="100%"></picture>
 
-![](https://github-readme-stats.vercel.app/api?username=anshu042&theme=transparent&hide_border=true)
-![](https://nirzak-streak-stats.vercel.app/?user=anshu042&theme=transparent&hide_border=true)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=anshu042&theme=transparent&hide_border=true&layout=compact)
+</details>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/focus-dark.svg"><img src="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/focus-light.svg" alt="What I work on: Admin dashboards: Role-based access, 2FA, OAuth sign-in, audit logs, release versioning; Content pipelines: Build-time API sync into static sites, with checks that protect live pages; Performance: Lighthouse and Core Web Vitals tuning, GA4 and GTM analytics; Integrations: Billing, email provisioning and lead-capture APIs; Delivery: Docker, GitHub Actions pipelines with tests, approval gates and rollback" width="100%"></picture>
 
-## 📫 Connect With Me
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/label-experience-dark.svg"><img src="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/label-experience-light.svg" alt="Experience" width="100%"></picture>
 
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:anshu04232@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/anshu042)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/anshhu04)
+<details open>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/exp-leapswitch-dark.svg"><img src="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/exp-leapswitch-light.svg" alt="Full Stack Developer, LeapSwitch Networks · Mar 2026 – Present" width="96%"></picture></summary>
 
----
-⭐ Always learning, building, and improving
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,100:38BDF8&height=100&section=footer&text=&fontSize=0" />
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/exp-leapswitch-body-dark.svg"><img src="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/exp-leapswitch-body-light.svg" alt="Joined as an intern in March 2026; full-time since September 2026. Built admin dashboards with FastAPI, Next.js and PostgreSQL, covering RBAC, mandatory 2FA, content and pricing management, and one-click website rebuilds Moved Astro website content and pricing from WordPress and hardcoded files to build-time API sync Raised a production site&#x27;s Lighthouse performance score from 56 to above 80 Migrated an application from SQLite to MySQL across 36 files and set up its CI/CD in GitHub Actions Built custom WordPress plugins and integrated the HostBill and SmarterMail APIs" width="100%"></picture>
 
+</details>
+
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/exp-codec-dark.svg"><img src="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/exp-codec-light.svg" alt="Full Stack Developer Intern, Codec Technologies · Jan 2026 – Apr 2026" width="96%"></picture></summary>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/exp-codec-body-dark.svg"><img src="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/exp-codec-body-light.svg" alt="Completed a 3-month AICTE-approved full-stack development internship" width="100%"></picture>
+
+</details>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/education-dark.svg"><img src="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/education-light.svg" alt="Education: Master of Computer Applications, University of Mumbai, 2024 – 2026; B.Sc. Computer Science, University of Mumbai, 2021 – 2024" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/footer-dark.svg"><img src="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/footer-light.svg" alt="Let&#x27;s build something. Open to full-stack and backend developer roles." width="100%"></picture>
+
+<p>
+<a href="mailto:anshu04232@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/btn-contact-dark.svg"><img src="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/btn-contact-light.svg" alt="anshu04232@gmail.com"></picture></a> <a href="#top"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/btn-top-dark.svg"><img src="https://raw.githubusercontent.com/anshukw/anshukw/main/assets/btn-top-light.svg" alt="Back to top"></picture></a>
+</p>
